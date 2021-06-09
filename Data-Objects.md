@@ -9,7 +9,7 @@ This section describes how to work with data.
 [Availability of Data in Rules](https://www.drupal.org/docs/7/modules/rules/data-objects/availability-of-data-in-rules)
 -----------------------------------------------------------------------------------------------------------------------
 
-Note to developers: See also the Developer Docs page on Data types for using hook_rules_data_info().
+Note to developers: See also the Developer Docs page on Data types for using `hook_rules_data_info()`.
 
 [Data Objects](https://www.drupal.org/docs/7/modules/rules/data-objects/data-objects)
 -------------------------------------------------------------------------------------
