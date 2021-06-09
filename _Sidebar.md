@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/backdrop-contrib/rules/wiki)
   * [Rules Core](https://github.com/backdrop-contrib/rules/wiki/Rules-Core)
   * [Data Objects](https://github.com/backdrop-contrib/rules/wiki/Data-Objects)
   * [Logical Operators](https://github.com/backdrop-contrib/rules/wiki/Logical-Operators)
