@@ -14,7 +14,9 @@ Events supported by default:
 <th>D6</th>
 <th>D7</th>
 <th>D8</th>
+<th>Backdrop</th>
 </tr><tr><th>Comment</th>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -22,11 +24,14 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>After publishing a comment</td>
 <td>✔</td>
 <td>✔</td>
 <td>tbc</td>
+<td>✔</td>
 </tr><tr><td>After saving a new comment</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -34,11 +39,14 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>After unpublishing a comment</td>
 <td>✔</td>
 <td>x</td>
 <td>tbc</td>
+<td>x</td>
 </tr><tr><td>Comment is being viewed</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -46,7 +54,9 @@ Events supported by default:
 <td>x</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><th>Nodes</th>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -54,7 +64,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>After saving new content</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -62,7 +74,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>Content is going to be saved</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -70,7 +84,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><th>System</th>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -78,11 +94,14 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>User is going to view a page</td>
 <td>✔</td>
 <td>x</td>
 <td>tbc</td>
+<td>x</td>
 </tr><tr><td>Drupal is initializing</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -90,7 +109,9 @@ Events supported by default:
 <td>x</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><th>Taxonomy (if enabled)</th>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -98,7 +119,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>After updating a term</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -106,27 +129,34 @@ Events supported by default:
 <td>x</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>Before saving a term</td>
 <td>x</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 </tr><tr><td>After deleting a vocabulary</td>
 <td>x</td>
 <td>✔</td>
 <td>tbc</td>
+<td>✔</td>
 </tr><tr><td>After saving a new vocabulary</td>
 <td>x</td>
 <td>✔</td>
 <td>tbc</td>
+<td>✔</td>
 </tr><tr><td>After updating an existing vocabulary</td>
 <td>x</td>
 <td>✔</td>
 <td>tbc</td>
+<td>✔</td>
 </tr><tr><td>Before saving a vocabulary</td>
 <td>x</td>
 <td>✔</td>
 <td>tbc</td>
+<td>✔</td>
 </tr><tr><th>User</th>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -134,7 +164,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>User account has been created</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -142,7 +174,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>User has logged in</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -150,7 +184,9 @@ Events supported by default:
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr><tr><td>User page has been viewed</td>
+<td>✔</td>
 <td>✔</td>
 <td>✔</td>
 <td>✔</td>
@@ -158,9 +194,10 @@ Events supported by default:
 <td>x</td>
 <td>✔</td>
 <td>✔</td>
+<td>✔</td>
 </tr></tbody></table>
 
-Rules events have nothing to do with calendars. ;)
+Note: Rules events have nothing to do with calendars. ;)
 
 ### Actions
 
