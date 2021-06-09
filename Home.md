@@ -18,7 +18,7 @@ If you've just installed Rules UI and don't see it there, be sure to clear your 
 
 ### Read more
 
-[Rules Core](https://backdropcms.org/user-guide/rules-core)
+[Rules Core](https://github.com/backdrop-contrib/rules/wiki/Rules-Core)
 
 [Data Objects](https://backdropcms.org/user-guide/rules-data-objects)
 
