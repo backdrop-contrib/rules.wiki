@@ -6,6 +6,8 @@ For example, in Rules's Admin UI, data from diverse set of resources is presente
 
 This section describes how to work with data.
 
+At the moment, these pages link to the corresponding Drupal pages. Backdrop-specific pages are TBD.
+
 [Availability of Data in Rules](https://www.drupal.org/docs/7/modules/rules/data-objects/availability-of-data-in-rules)
 -----------------------------------------------------------------------------------------------------------------------
 
