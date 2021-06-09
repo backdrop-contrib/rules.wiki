@@ -24,7 +24,7 @@ If you've just installed Rules UI and don't see it there, be sure to clear your 
 
 [Logical Operators](https://backdropcms.org/user-guide/rules-logical-operators)
 
-[Rules Configuration Types](https://backdropcms.org/user-guide/rules-configuration-types)
+[Configuration Types](https://github.com/backdrop-contrib/rules/wiki/Configuration-Types)
 
 [Rules Glossary](https://backdropcms.org/user-guide/rules-glossary)
 
