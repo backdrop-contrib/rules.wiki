@@ -10,43 +10,155 @@ Rules allows you to configure actions to be fired on various events. For example
 
 Events supported by default:
 
-| Event | D6 | D7 | D8 |
-| Comment |   |   |   |
-| After deleting a comment | ✔ | ✔ | ✔ |
-| After publishing a comment | ✔ | ✔ | tbc |
-| After saving a new comment | ✔ | ✔ | ✔ |
-| After saving an updated comment | ✔ | ✔ | ✔ |
-| After unpublishing a comment | ✔ | x | tbc |
-| Comment is being viewed | ✔ | ✔ | ✔ |
-| Before saving a comment | x | ✔ | ✔ |
-| Nodes |   |   |   |
-| After deleting content | ✔ | ✔ | ✔ |
-| After saving new content | ✔ | ✔ | ✔ |
-| After updating existing content | ✔ | ✔ | ✔ |
-| Content is going to be saved | ✔ | ✔ | ✔ |
-| Content is going to be viewed | ✔ | ✔ | ✔ |
-| System |   |   |   |
-| Cron maintenance tasks are performed | ✔ | ✔ | ✔ |
-| User is going to view a page | ✔ | x | tbc |
-| Drupal is initializing | ✔ | ✔ | ✔ |
-| System log entry is created | x | ✔ | ✔ |
-| Taxonomy (if enabled) |   |   |   |
-| After saving a new term | ✔ | ✔ | ✔ |
-| After updating a term | ✔ | ✔ | ✔ |
-| After deleting a term | x | ✔ | ✔ |
-| Before saving a term | x | ✔ | ✔ |
-| After deleting a vocabulary | x | ✔ | tbc |
-| After saving a new vocabulary | x | ✔ | tbc |
-| After updating an existing vocabulary | x | ✔ | tbc |
-| Before saving a vocabulary | x | ✔ | tbc |
-| User |   |   |   |
-| User account details have been updated | ✔ | ✔ | ✔ |
-| User account has been created | ✔ | ✔ | ✔ |
-| User has been deleted | ✔ | ✔ | ✔ |
-| User has logged in | ✔ | ✔ | ✔ |
-| User has logged out | ✔ | ✔ | ✔ |
-| User page has been viewed | ✔ | ✔ | ✔ |
-| Before saving a user account | x | ✔ | ✔ |
+<table><tbody><tr><th>Event</th>
+<th>D6</th>
+<th>D7</th>
+<th>D8</th>
+</tr><tr><th>Comment</th>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr><tr><td>After deleting a comment</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After publishing a comment</td>
+<td>✔</td>
+<td>✔</td>
+<td>tbc</td>
+</tr><tr><td>After saving a new comment</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After saving an updated comment</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After unpublishing a comment</td>
+<td>✔</td>
+<td>x</td>
+<td>tbc</td>
+</tr><tr><td>Comment is being viewed</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>Before saving a comment</td>
+<td>x</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><th>Nodes</th>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr><tr><td>After deleting content</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After saving new content</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After updating existing content</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>Content is going to be saved</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>Content is going to be viewed</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><th>System</th>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr><tr><td>Cron maintenance tasks are performed</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User is going to view a page</td>
+<td>✔</td>
+<td>x</td>
+<td>tbc</td>
+</tr><tr><td>Drupal is initializing</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>System log entry is created</td>
+<td>x</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><th>Taxonomy (if enabled)</th>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr><tr><td>After saving a new term</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After updating a term</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After deleting a term</td>
+<td>x</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>Before saving a term</td>
+<td>x</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>After deleting a vocabulary</td>
+<td>x</td>
+<td>✔</td>
+<td>tbc</td>
+</tr><tr><td>After saving a new vocabulary</td>
+<td>x</td>
+<td>✔</td>
+<td>tbc</td>
+</tr><tr><td>After updating an existing vocabulary</td>
+<td>x</td>
+<td>✔</td>
+<td>tbc</td>
+</tr><tr><td>Before saving a vocabulary</td>
+<td>x</td>
+<td>✔</td>
+<td>tbc</td>
+</tr><tr><th>User</th>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr><tr><td>User account details have been updated</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User account has been created</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User has been deleted</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User has logged in</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User has logged out</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>User page has been viewed</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr><tr><td>Before saving a user account</td>
+<td>x</td>
+<td>✔</td>
+<td>✔</td>
+</tr></tbody></table>
 
 Rules events have nothing to do with calendars. ;)
 
