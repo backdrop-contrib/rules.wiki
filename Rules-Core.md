@@ -1,6 +1,6 @@
 ​
 
-### An Overview:
+### An Overview
 
 The [Rules](https://www.drupal.org/project/rules) module allows site administrators to define conditionally executed actions based on occurring event conditions. You can read more about this topic at [Wikipedia's ECA-rules article](http://en.wikipedia.org/wiki/Event_Condition_Action)). This can be a complicated subject at first, but the most important take away message going into it is that Rules opens opportunities for site builders and developers to extend Drupal in ways not possible before.
 
