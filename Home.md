@@ -20,7 +20,7 @@ If you've just installed Rules UI and don't see it there, be sure to clear your 
 
 [Rules Core](https://github.com/backdrop-contrib/rules/wiki/Rules-Core)
 
-[Data Objects](https://backdropcms.org/user-guide/rules-data-objects)
+[Data Objects](https://github.com/backdrop-contrib/rules/wiki/Data-Objects)
 
 [Logical Operators](https://backdropcms.org/user-guide/rules-logical-operators)
 
