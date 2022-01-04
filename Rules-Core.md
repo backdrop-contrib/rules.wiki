@@ -2,7 +2,7 @@
 
 ### An Overview
 
-The [Rules](https://backdropcms.org/project/rules) module allows site administrators to define conditionally executed actions based on occurring event conditions. You can read more about this topic at [Wikipedia's ECA-rules article](http://en.wikipedia.org/wiki/Event_Condition_Action)). This can be a complicated subject at first, but the most important take away message going into it is that Rules opens opportunities for site builders and developers to extend Drupal in ways not possible before.
+The [Rules](https://backdropcms.org/project/rules) module allows site administrators to define conditionally executed actions based on occurring event conditions. You can read more about this topic at [Wikipedia's ECA-rules article](http://en.wikipedia.org/wiki/Event_Condition_Action)). This can be a complicated subject at first, but the most important take away message going into it is that Rules opens opportunities for site builders and developers to extend Backdrop in ways not possible before.
 
 ### Events
 
@@ -221,7 +221,7 @@ So let's have a look at how actions & events play together:
 
 This is an example, that shows how Rules is firing actions. It shows an action, which is configured to be fired on the event "Content has been updated".
 
-Note that there are two different kind of actions: First off there are "drupal core actions", compatible with the trigger module and also with the Rules module. Then there are Rules-compatible actions, that can be only used with the Rules module, and these are a bit more powerful.
+Note that there are two different kind of actions: First off there are "backdrop core actions", compatible with the trigger module and also with the Rules module. Then there are Rules-compatible actions, that can be only used with the Rules module, and these are a bit more powerful.
 
 ### Conditions
 
