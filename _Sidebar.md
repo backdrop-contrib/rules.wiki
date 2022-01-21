@@ -1,4 +1,5 @@
 * [Home](https://github.com/backdrop-contrib/rules/wiki)
+  * [Upgrading Rules from Drupal 7](https://github.com/backdrop-contrib/rules/wiki/Upgrading-Rules-from-Drupal-7)
   * [Rules Core](https://github.com/backdrop-contrib/rules/wiki/Rules-Core)
   * [Data Objects](https://github.com/backdrop-contrib/rules/wiki/Data-Objects)
   * [Logical Operators](https://github.com/backdrop-contrib/rules/wiki/Logical-Operators)
