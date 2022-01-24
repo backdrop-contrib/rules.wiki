@@ -12,7 +12,7 @@ The Rules project includes:
 
 ### Upgrading Rules from Drupal 7
 
-If you are upgrading a site to Backdrop from Drupal 7 that includes Rules, there are [some extra steps you should take before starting the migration(https://github.com/backdrop-contrib/rules/wiki/Upgrading-Rules-from-Drupal-7).
+If you are upgrading a site to Backdrop from Drupal 7 that includes Rules, there are [some extra steps you should take before starting the migration](https://github.com/backdrop-contrib/rules/wiki/Upgrading-Rules-from-Drupal-7).
 
 ### Configuring Rules through the UI
 
