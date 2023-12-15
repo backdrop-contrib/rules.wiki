@@ -5,3 +5,4 @@
   * [Logical Operators](https://github.com/backdrop-contrib/rules/wiki/Logical-Operators)
   * [Configuration Types](https://github.com/backdrop-contrib/rules/wiki/Configuration-Types)
   * [Rules Glossary](https://github.com/backdrop-contrib/rules/wiki/Glossary)
+  * [Using Component Rules to create conditional sub-rules](https://github.com/backdrop-contrib/rules/wiki/Using-Component-Rules-to-create-conditional-sub%E2%80%90rules)
